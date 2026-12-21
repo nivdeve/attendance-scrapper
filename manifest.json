@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "DigiCampus Attendance Summary",
+  "version": "1.0.0",
+  "description": "Tracks separate attendance slots and plans leave around the DigiCampus timetable.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_title": "Bunkmate Attendance Planner",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://rajalakshmi.digiicampus.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bunkmate Attendance Planner</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Attendance &amp; Leave Planner</h1>
+        <p>Separate Lecture and Practical attendance, planned against your timetable.</p>
+      </header>
+
+      <section class="date-range" aria-label="Planner date range">
+        <label>
+          Start date
+          <input id="start-date" type="date">
+        </label>
+        <label>
+          End date
+          <input id="end-date" type="date">
+        </label>
+      </section>
+
+      <div class="actions">
+        <button id="sync-button" class="primary">Sync attendance</button>
+        <button id="export-button" type="button">Export saved data (JSON)</button>
+      </div>
+      <p class="muted export-note">
+        Export stays on your device until you choose to share the downloaded file.
+      </p>
+      <div id="status" role="status" aria-live="polite"></div>
+      <div id="data-times" class="muted"></div>
+
+      <p class="notice">
+        Calendar sessions are estimates, not confirmed classes. Mark weather
+        closures or other cancellations as “No class”; they will not consume
+        attendance allowance.
+      </p>
+      <section id="attendance-summary" aria-label="Current attendance"></section>
+      <div id="planner"></div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

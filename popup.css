@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 720px;
+  min-height: 420px;
+  max-height: 700px;
+  margin: 0;
+  overflow: auto;
+  color: #242424;
+  background: #f6f7f9;
+  font: 14px Arial, sans-serif;
+}
+
+main {
+  padding: 18px;
+}
+
+header h1 {
+  margin: 0;
+  color: #b52e32;
+  font-size: 20px;
+}
+
+header p,
+.muted {
+  color: #626a73;
+}
+
+header p {
+  margin: 6px 0 16px;
+}
+
+.date-range {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.date-range label {
+  display: grid;
+  flex: 1;
+  gap: 5px;
+  font-weight: 600;
+}
+
+input[type="date"] {
+  min-height: 36px;
+  padding: 6px;
+  border: 1px solid #c8cdd3;
+  border-radius: 4px;
+  font: inherit;
+}
+
+button.primary {
+  min-height: 38px;
+  padding: 8px 14px;
+  color: #fff;
+  background: #e65350;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actions button:not(.primary) {
+  min-height: 38px;
+  padding: 8px 12px;
+  color: #333;
+  background: #fff;
+  border: 1px solid #c8cdd3;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.export-note {
+  margin: 4px 0;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+#status {
+  min-height: 20px;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.muted {
+  margin-top: 3px;
+  font-size: 12px;
+}
+
+.notice {
+  padding: 9px;
+  background: #fff6df;
+  border-left: 3px solid #d5a223;
+  line-height: 1.4;
+}
+
+.attendance-summary {
+  margin: 12px 0;
+  padding: 10px;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #d9dde2;
+  border-radius: 5px;
+}
+
+.attendance-summary h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.attendance-summary p {
+  margin: 4px 0 8px;
+  line-height: 1.4;
+}
+
+.attendance-summary table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.attendance-summary th,
+.attendance-summary td {
+  padding: 7px 6px;
+  border-bottom: 1px solid #e4e6e9;
+  vertical-align: top;
+}
+
+.attendance-summary thead th {
+  background: #f6f7f9;
+}
+
+.attendance-summary tbody th {
+  font-weight: 600;
+}
+
+.plan-summary {
+  margin: 12px 0;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #d9dde2;
+  border-radius: 5px;
+  line-height: 1.5;
+}
+
+.day {
+  margin: 9px 0;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #d9dde2;
+  border-left: 4px solid #3b8f5a;
+  border-radius: 5px;
+}
+
+.day.not-recommended {
+  border-left-color: #9c3d3d;
+}
+
+.day.cancelled {
+  border-left-color: #7b8189;
+  opacity: 0.78;
+}
+
+.day.high-risk {
+  border-color: #d32f2f;
+  border-left-color: #d32f2f;
+  background: #fff0f0;
+}
+
+.day-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.day-items {
+  margin: 7px 0 0;
+  padding-left: 19px;
+}
+
+.day-items li {
+  margin: 4px 0;
+}
+
+.risk-label {
+  color: #b00020;
+  font-weight: 700;
+}
+
+.cancel-toggle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.empty {
+  padding: 12px;
+  color: #626a73;
+  background: #fff;
+  border: 1px solid #d9dde2;
+  border-radius: 5px;
+}
